@@ -3,6 +3,4 @@
 - 🎓 Formada em Desenvolvimento de Sistemas pelo **IFPE**.
 - 💼 Aberta a oportunidades como **Desenvolvedora Júnior** ou **QA**.
 
-<div align="center">
-  <img height="165em" src="https://vercel.app" />
-</div>
+[![ssilvalais's GitHubCard](https://githubcard.com/ssilvalais.svg?d=uhNLcjLQsaKU)](https://githubcard.com/ssilvalais/card?utm_source=github&utm_medium=readme)
