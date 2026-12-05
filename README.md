@@ -1,3 +1,8 @@
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=ssilvalais)](https://github.com/stats-organization/github-stats-extended)
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=ssilvalais&show_icons=true)
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=ssilvalais&show_icons=true&theme=gruvbox)
+### Olá, eu sou a Laís 👋
+
+- 🎓 Formada em Desenvolvimento de Sistemas pelo **IFPE**.
+- 💼 Aberta a oportunidades como **Desenvolvedora Júnior** ou **QA**.
+
+<div align="center">
+  <img height="165em" src="https://vercel.app" />
+</div>
